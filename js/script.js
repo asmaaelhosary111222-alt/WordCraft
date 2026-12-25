@@ -98,7 +98,7 @@ const stats = {
       }
     }
     if (this.totalWords > 0) {
-      this.progress = (this.learnedWords / this.totalWords) * 100;
+      this.progress = Math.round( (this.learnedWords / this.totalWords) * 100);
     } else {
       this.progress = 0;
     }
