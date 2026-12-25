@@ -1,0 +1,196 @@
+:root {
+  --olive-dark: #28301C;
+  --olive: #323D25;
+  --gold: #9A7E3B;
+  --sage: #D2CF9A;
+  --text: #F3F1DE;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+[hidden] { display: none !important; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--olive-dark);
+  color: var(--text);
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+#detailCounts {
+  white-space: pre-line;
+}
+.header { text-align: center; margin-bottom: 2rem; }
+.header h1 { font-size: 2.5rem; }
+.header h1 span { color: var(--sage); }
+.header p { color: var(--sage); }
+
+.container { max-width: 960px; margin: 0 auto; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.stat {
+  background: var(--olive);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 0.75rem;
+  text-align: center;
+}
+.stat-label { display: block; font-size: 0.85rem; color: var(--sage); }
+.stat strong { font-size: 1.6rem; }
+
+.progress {
+  height: 8px;
+  background: var(--olive);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 1rem 0 1.5rem;
+}
+.progress-bar {
+  width: 0;
+  height: 100%;
+  background: var(--gold);
+  transition: width 0.3s;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--olive);
+  border-radius: 16px;
+  padding: 1.5rem;
+  overflow-wrap: anywhere;
+}
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--sage);
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+.liStyle {
+  list-style: none;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background-color: #f4f0ff;
+  border: 1px solid #ded5f5;
+  border-radius: 8px;
+  color: #35245c;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.liStyle:hover {
+  background-color: #e7defa;
+  transform: translateX(5px);
+}
+label { display: block; font-size: 0.9rem; margin-bottom: 0.25rem; }
+.liStyle {
+  position: relative;
+}
+.word-badge {
+  /* display: inline-block; */
+  padding: 5px 10px;
+  border-radius: 40px;
+  
+  font-size: 0.6rem;
+position: absolute;
+top: 5px;
+right: 10px;
+  
+  font-weight: 600;
+
+}
+
+.learned {
+  background-color: #262626;
+  color: white;
+}
+
+.not-learned {
+  background-color: #eeeeee;
+  color: #000;
+}
+input, textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--olive-dark);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.75rem;
+  resize: vertical;
+}
+input::placeholder, textarea::placeholder { color: var(--sage); opacity: 0.6; }
+
+input:focus-visible, textarea:focus-visible, .btn:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.btn {
+  font: inherit;
+  font-weight: 600;
+  color: var(--sage);
+  background: transparent;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+}
+.btn:hover { background: var(--olive-dark); }
+.btn-primary {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: var(--olive-dark);
+}
+.btn-primary:hover { background: var(--text); }
+
+.word-list { list-style: none; }
+
+.word-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--gold);
+}
+.word-item.learned .word-term { color: var(--sage); }
+.word-term { font-weight: 600; }
+
+.badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: var(--sage);
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  padding: 0 0.6rem;
+}
+
+.message { color: var(--sage); margin-bottom: 0.5rem; }
+.message:empty { display: none; }
+.message.error { color: #FFB4A2; }
+
+.empty, .meta { color: var(--sage); font-size: 0.9rem; }
+.example { font-style: italic; color: var(--sage); }
+.question { font-size: 1.1rem; margin-bottom: 0.75rem; }
+#detailsContent p { margin-top: 0.5rem; }
+
+@media (max-width: 700px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}

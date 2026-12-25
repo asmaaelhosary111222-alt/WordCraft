@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordCraft – Vocabulary Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>Word<span>Craft</span></h1>
+    <p>Build your vocabulary, one word at a time.</p>
+  </header>
+
+  <main class="container">
+    <!-- Statistics -->
+    <section class="stats" aria-label="Learning statistics">
+      <div class="stat"><span class="stat-label">Words</span><strong id="totalWords">0</strong></div>
+      <div class="stat"><span class="stat-label">Learned</span><strong id="learnedWords">0</strong></div>
+      <div class="stat"><span class="stat-label">Progress</span><strong id="progressText">0%</strong></div>
+      <div class="stat"><span class="stat-label">Best score</span><strong id="bestScore">0%</strong></div>
+    </section>
+
+    <div class="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="grid">
+      <!-- Add word -->
+      <section class="card">
+        <h2>Add a word</h2>
+        <form id="wordForm" novalidate>
+          <label for="termInput">Word</label>
+          <input type="text" id="termInput" placeholder="Resilient">
+
+          <label for="definitionInput">Definition</label>
+          <textarea id="definitionInput" rows="2" placeholder="Able to recover quickly"></textarea>
+
+          <label for="exampleInput">Example sentence</label>
+          <input type="text" id="exampleInput" placeholder="She is resilient under pressure.">
+
+          <label for="categoryInput">Category</label>
+          <input type="text" id="categoryInput" placeholder="Adjective">
+
+          <p class="message" id="formMessage" aria-live="polite"></p>
+
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Add word</button>
+            <button type="button" class="btn" id="removeLastBtn">Remove last</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Word list -->
+      <section class="card">
+        <h2>My words</h2>
+        <label for="searchInput">Search</label>
+        <input type="search" id="searchInput" placeholder="Search by word or category">
+        <p class="message" id="listMessage" aria-live="polite"></p>
+        <ul class="word-list" id="wordList"></ul>
+      </section>
+
+      <!-- Word details -->
+      <section class="card">
+        <h2>Word details</h2>
+        <p class="empty" id="detailsEmpty">Choose a word to see its details.</p>
+        <div id="detailsContent" hidden>
+          <h3 id="detailTerm"></h3>
+          <span class="badge" id="detailCategory"></span>
+          <p id="detailDefinition"></p>
+          <p class="example" id="detailExample"></p>
+          <p class="meta" id="detailCounts"></p>
+        </div>
+      </section>
+
+      <!-- Quiz -->
+      <section class="card">
+        <h2>Word challenge</h2>
+
+        <div id="quizStart">
+          <label for="questionCount">Number of questions</label>
+          <input type="number" id="questionCount" min="1" value="5">
+          <button type="button" class="btn btn-primary" id="startQuizBtn">Start challenge</button>
+        </div>
+
+        <form id="quizForm" novalidate hidden>
+          <p class="meta" id="questionNumber"></p>
+          <p class="question" id="questionText"></p>
+          <label for="answerInput">Your answer</label>
+          <input type="text" id="answerInput" autocomplete="off">
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Check answer</button>
+            <button type="button" class="btn" id="nextBtn">Next question</button>
+          </div>
+        </form>
+
+        <p class="message" id="quizMessage" aria-live="polite"></p>
+        <p class="meta" id="scoreText"></p>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
