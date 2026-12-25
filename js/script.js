@@ -1,45 +1,73 @@
 // Your JavaScript goes here. Start with Task 1.1.
 const words = [
-  {
-    term: "Déjà vu",
-    definition:
-      "the strange moment you feel like you lived a moment in the past you're going through right now",
-    example:
-      "you eat pasta and suddenly you remember going through the same situation of eating the same pasta with the same flavor before",
+   {
+    term: "Iteration",
+    definition: "The process of repeating an action or set of steps to achieve or improve a result.",
+    example: "Each iteration of the development process made the application better.",
     category: "Noun",
-    learned: true,
-  },
-  {
-    term: "Concretely",
-    definition:
-      "In a clear, specific, and practical way, rather than in an abstract or general way.",
-    example: "Can you explain concretely how this JavaScript function works?",
-    category: "Adverb",
-    learned: true,
-  },
-  {
-    term: "Demonstrated",
-    definition:
-      "Showed or proved something through actions, examples, or evidence.",
-    example: "The instructor demonstrated how to use a for loop.",
-    category: "Verb",
     learned: false,
   },
   {
-    term: "Uninitialized",
-    definition:
-      "A variable or value that has been declared but has not yet been given its initial value.",
-    example: "The variable was uninitialized when the program tried to use it.",
+    term: "Efficiently",
+    definition: "In a way that achieves a result without wasting time, energy, or resources.",
+    example: "She organized her JavaScript code efficiently.",
+    category: "Adverb",
+    learned: false,
+  },
+  {
+    term: "Consistent",
+    definition: "Always behaving or performing in the same reliable way.",
+    example: "Consistent practice helped him improve his programming skills.",
     category: "Adjective",
     learned: false,
   },
   {
-    term: "refinement",
-    definition:
-      "The process of improving something by making small changes to increase its quality, clarity, or effectiveness.",
-    example:
-      "After testing the JavaScript project, I made a few refinements to improve the user experience.",
-    category: "Noun",
+    term: "Accumulate",
+    definition: "To gradually collect or gather something over time.",
+    example: "The application accumulates points whenever the user answers correctly.",
+    category: "Verb",
+    learned: false,
+  },
+  {
+    term: "Retrieve",
+    definition: "To get or bring back information that was previously stored.",
+    example: "JavaScript retrieves the user's best score from localStorage.",
+    category: "Verb",
+    learned: false,
+  },
+  {
+    term: "Validate",
+    definition: "To check whether something is correct, acceptable, or meets specific requirements.",
+    example: "We validate the form before adding a new vocabulary word.",
+    category: "Verb",
+    learned: false,
+  },
+  {
+    term: "Temporary",
+    definition: "Lasting for only a limited period of time.",
+    example: "The success message is temporary and disappears after five seconds.",
+    category: "Adjective",
+    learned: false,
+  },
+  {
+    term: "Persistent",
+    definition: "Continuing to exist or remain over time despite changes or difficulties.",
+    example: "LocalStorage provides persistent storage for the user's best score.",
+    category: "Adjective",
+    learned: false,
+  },
+  {
+    term: "Manipulate",
+    definition: "To control, handle, or change something skillfully.",
+    example: "JavaScript allows developers to manipulate HTML elements through the DOM.",
+    category: "Verb",
+    learned: false,
+  },
+  {
+    term: "Implement",
+    definition: "To put a plan, idea, or solution into action.",
+    example: "We implemented a search feature to help users find vocabulary words.",
+    category: "Verb",
     learned: false,
   },
 ];
